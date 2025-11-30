@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Student Registration</h2>
+  
+  <form action="/submit" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="major" placeholder="Major" required>
+    <input type="text" name="nim" placeholder="NIM" required>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <a class="view-btn" href="/data">View All Data</a>
+</div>
+
+</body>
+</html>
